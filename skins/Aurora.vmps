@@ -1,0 +1,22 @@
+{
+  "format": "vmps",
+  "version": 1,
+  "name": "Aurora",
+  "author": "VMP contributors",
+  "size": [560, 240],
+  "background": {
+    "gradient": ["#08131F", "#123E5C"]
+  },
+  "accent": "#63D2FF",
+  "text_color": "#F2FAFF",
+  "muted_color": "#9DB6C9",
+  "art": [16, 50, 156, 156],
+  "art_radius": 12,
+  "title": [192, 48, 300, 26],
+  "artist": [192, 78, 300, 18],
+  "visualizer": [192, 108, 330, 30],
+  "seek": [192, 152, 330, 16],
+  "time": [192, 172, 330, 16],
+  "controls": [192, 190, 330, 38],
+  "volume": [16, 214, 156, 20]
+}

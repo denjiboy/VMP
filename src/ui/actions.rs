@@ -1,0 +1,88 @@
+//! Deferred UI actions. Painting functions only enqueue these; the app applies
+//! them after the frame, which keeps mutable state and egui closures decoupled.
+
+use std::path::PathBuf;
+
+use crate::audio::eq::EqSettings;
+use crate::types::{
+    Dialog, LayoutMode, LibraryView, MediaKind, Section, SortKey, ThemeId, ToastKind,
+    VisualizationKind,
+};
+
+#[derive(Debug, Clone)]
+pub enum Action {
+    SetSection(Section),
+    SetView(LibraryView),
+    SelectAlbum(Option<String>),
+    SelectArtist(Option<String>),
+    SelectGenre(Option<String>),
+    SelectFolder(Option<PathBuf>),
+    Play(Vec<u64>, usize),
+    PlayOne(u64),
+    Enqueue(Vec<u64>),
+    PlayNext(Vec<u64>),
+    TogglePlay,
+    Stop,
+    Next,
+    Previous,
+    Seek(f64),
+    SeekRelative(f64),
+    SetVolume(f32),
+    ToggleMute,
+    ToggleShuffle,
+    CycleRepeat,
+    SetSort(SortKey),
+    SetLayout(LayoutMode),
+    SetVisualization(VisualizationKind),
+    SetTheme(ThemeId),
+    OpenDialog(Dialog),
+    CreatePlaylist(String),
+    RenamePlaylist(u64, String),
+    DeletePlaylist(u64),
+    AddToPlaylist(u64, Vec<u64>),
+    RemoveFromPlaylist(u64, Vec<u64>),
+    ImportPlaylist,
+    ExportPlaylist(u64),
+    RemoveTracks(Vec<u64>),
+    ClearLibrary,
+    AddFolder(MediaKind),
+    RemoveFolder(PathBuf),
+    Rescan,
+    CancelScan,
+    SetEq(EqSettings),
+    StartShare,
+    StopShare,
+    ChooseSyncDestination,
+    StartSync(Vec<u64>),
+    CancelSync,
+    ToggleCompact,
+    ToggleFullscreen,
+    TogglePlaylistPane,
+    Quit,
+    Minimize,
+    ToggleMaximize,
+    StartDrag,
+    BeginResize(egui::ResizeDirection),
+    Reveal(PathBuf),
+    OpenExternally(PathBuf),
+    OpenUrl(String),
+    CopyText(String),
+    Toast(String, ToastKind),
+    SetRating(u64, u8),
+    PlayFile(PathBuf),
+    AddFiles(Vec<PathBuf>),
+    TrackInfo(u64),
+    ClearSelection,
+    SelectAll(Vec<u64>),
+    ScrollToPlaying,
+    RemoveFromQueue(u64),
+    ClearQueue,
+    /// Load and apply a skin, switching the window into skin mode.
+    ApplySkin(PathBuf),
+    /// Return to the standard layout and forget the skin.
+    ExitSkin,
+    /// Open a file picker, copy the chosen skin into the skins folder and apply it.
+    ImportSkin,
+    /// Re-scan the skins folder.
+    ReloadSkins,
+}
