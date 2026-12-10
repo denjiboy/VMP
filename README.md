@@ -8,3 +8,9 @@ Mostly feature built.
 Mostly also built with AI, like 90% of it, if anyone wants to step up and contribute, be my guest.
 
 I, Denjiboy, just wanted to get this project off the ground so maybe we can see the light of the best media player of all time coming to modern-system implemented with tons more features.
+
+## Screenshots
+
+![VMP main window](Images/screenshot-main.png)
+
+![VMP Basic WMP Skin Support (broken)](Images/Screenshot_20261210_052048.png)
