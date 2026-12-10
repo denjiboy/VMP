@@ -14,3 +14,11 @@ I, Denjiboy, just wanted to get this project off the ground so maybe we can see 
 ![VMP main window](Images/Screenshot_20261210_051937.png)
 
 ![VMP Basic WMP Skin Support (broken)](Images/Screenshot_20261210_052048.png)
+
+## Broken/Buggy
+
+Video doesn't work.
+
+Skins are kind-of functional but not really.
+
+Inconsistencies in UI.
