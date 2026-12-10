@@ -1,2 +1,10 @@
 # VMP
-A clean-room reimplementation of "Windows Media Player" in Rust
+A clean-room reimplementation of "Windows Media Player" in Rust.
+
+Currently only prioritizes Linux support (duh).
+
+Mostly feature built.
+
+Mostly also built with AI, like 90% of it, if anyone wants to step up and contribute, be my guest.
+
+I, Denjiboy, just wanted to get this project off the ground so maybe we can see the light of the best media player of all time coming to modern-system implemented with tons more features.
